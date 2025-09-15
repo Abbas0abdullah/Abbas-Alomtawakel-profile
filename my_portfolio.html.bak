@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abbas Portfolio</title>
+    <link rel="stylesheet" href="../CSS/portfolio_CSS.CSS">
+    <link rel="stylesheet" href="../CSS/all.css">
+    <!-- <link rel="stylesheet" href="../CSS/bootstrap.min.css"> -->
+</head>
+<body>
+    <div class="container">
+            
+        <aside>
+            
+            <img src="../IMAGE/my_photo.jpg" alt="Abbas Al-motawakel photo  ">
+            <p>Abbas Al-motawakel</p>
+            
+           <div class="icons">
+            <a href="tel:+967770111543"><i class="fa-solid fa-phone"></i></a>
+            <a href="mailto:abbas.almotawakel@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+            <a href="https://www.instagram.com/2a_kel" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://wa.me/967770111543" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+           </div>
+
+            <nav>
+                <ul>
+                    <li><a href="#Home">Home</a></li>
+                    <li><a href="#About-me">About Me</a></li>
+                    <li><a href="#My-Works">My Works</a></li>
+                    <li><a href="#certificates">Certificates</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main>
+            <header>
+                <!-- <i class="fa-thin fa-bars"></i> -->
+                 <button class="hamburger"><i class="fa-solid fa-bars"></i></button>
+                <h2>My Portfolio</h2>
+                <a href="Log in.html">Log in</a>
+            </header>
+
+            <section id="Home" class="Home">
+                <h1>Abbas Al-motawakel</h1>
+                <h3>I'm <span>Developer</span></h3>
+            </section>
+
+            <section id="About-me" class="About-me">
+                 <h2>About me</h2><hr>
+                <p>I'm Abbas Al-Mutawakel, a student interested in website development and modern technology. My background in business administration helps me combine the technical and intellectual aspects of projects. I enjoy continuous learning and acquiring new skills in programming and web design. I seek to build a career that combines business administration and technology to create practical and useful solutions.</p>
+            </section>
+
+            <section id="My-Works" class="My-Works">
+                <h2>My Works</h2><hr>
+                <p>Coming soon...</p>
+            </section>
+
+            <section id="certificates" class="certificates" >
+                <h2>Certificates</h2><hr>
+                <div class="card card-1">
+                    1111
+                </div>
+                <div class="card card-2">
+                   111
+                </div>
+                <div class="card card-3">
+                    111   
+                </div>
+            </section>
+
+            <section id="contact" class="contact">
+                <div class="container-contact">
+                    <h2>Contact Us</h2><hr>
+                    <form action="my_portfolio.html" method="post">
+                        <label for="First-name">Your Name</label>
+                        <input type="text" id="First-name" name="First-name">
+
+                        <label for="email">Your Email</label>
+                        <input type="email" name="email" id="email" required>
+
+                        <label for="Subject">Subject</label>
+                        <input type="text" name="Subject" id="Subject" required>
+
+                        <label for="Message">Message</label>
+                        <textarea name="Message" id="Message" required></textarea>
+
+                        <button type="submit">Send Message</button>
+                    </form>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Abbas Al-motawakel. All rights reserved.</p>
+    </footer>
+   
+    <script>
+      const hamburger = document.querySelector(".hamburger");
+      const aside = document.querySelector("aside");
+
+      hamburger.addEventListener("click", () => {
+        aside.classList.toggle("active"); 
+      });
+      
+      document.addEventListener("click", (e) => {
+        if (!aside.contains(e.target) && !hamburger.contains(e.target)) {
+          aside.classList.remove("active");
+        }
+      });
+    </script>
+
+</body>
+</html>
